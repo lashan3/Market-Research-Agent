@@ -1,0 +1,11 @@
+services:
+  market-deck:
+    build: .
+    container_name: market-research-deck-agent
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8000"
+    ports:
+      - "8000:8000"
